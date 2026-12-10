@@ -1,5 +1,61 @@
 [
   {
+    "id": "175",
+    "slug": "combine-two-tables",
+    "title": "Combine Two Tables",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "529 ms",
+    "memory": "",
+    "timestamp": 1793145600,
+    "file": "Easy/0175-combine-two-tables.sql"
+  },
+  {
+    "id": "176",
+    "slug": "second-highest-salary",
+    "title": "Second Highest Salary",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "242 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0176-second-highest-salary.sql"
+  },
+  {
+    "id": "180",
+    "slug": "consecutive-numbers",
+    "title": "Consecutive Numbers",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "518 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0180-consecutive-numbers.sql"
+  },
+  {
+    "id": "181",
+    "slug": "employees-earning-more-than-their-managers",
+    "title": "Employees Earning More Than Their Managers",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "391 ms",
+    "memory": "",
+    "timestamp": 1796256000,
+    "file": "Easy/0181-employees-earning-more-than-their-managers.sql"
+  },
+  {
     "id": "183",
     "slug": "customers-who-never-order",
     "title": "Customers Who Never Order",
@@ -10,6 +66,651 @@
     "lang": "mysql",
     "runtime": "469 ms",
     "memory": "0B",
-    "timestamp": 1796893136
+    "timestamp": 1796893136,
+    "file": "Easy/0183-customers-who-never-order/Solution.sql"
+  },
+  {
+    "id": "185",
+    "slug": "department-top-three-salaries",
+    "title": "Department Top Three Salaries",
+    "difficulty": "Hard",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "938 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Hard/0185-department-top-three-salaries.sql"
+  },
+  {
+    "id": "196",
+    "slug": "delete-duplicate-emails",
+    "title": "Delete Duplicate Emails",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "750 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0196-delete-duplicate-emails.sql"
+  },
+  {
+    "id": "197",
+    "slug": "rising-temperature",
+    "title": "Rising Temperature",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "430 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0197-rising-temperature.sql"
+  },
+  {
+    "id": "550",
+    "slug": "game-play-analysis-iv",
+    "title": "Game Play Analysis IV",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "551 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0550-game-play-analysis-iv.sql"
+  },
+  {
+    "id": "570",
+    "slug": "managers-with-at-least-5-direct-reports",
+    "title": "Managers with at Least 5 Direct Reports",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "319 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0570-managers-with-at-least-5-direct-reports.sql"
+  },
+  {
+    "id": "577",
+    "slug": "employee-bonus",
+    "title": "Employee Bonus",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1158 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0577-employee-bonus.sql"
+  },
+  {
+    "id": "584",
+    "slug": "find-customer-referee",
+    "title": "Find Customer Referee",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "471 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0584-find-customer-referee.sql"
+  },
+  {
+    "id": "585",
+    "slug": "investments-in-2016",
+    "title": "Investments in 2016",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "527 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0585-investments-in-2016.sql"
+  },
+  {
+    "id": "595",
+    "slug": "big-countries",
+    "title": "Big Countries",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "250 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0595-big-countries.sql"
+  },
+  {
+    "id": "602",
+    "slug": "friend-requests-ii-who-has-the-most-friends",
+    "title": "Friend Requests II: Who Has the Most Friends",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "332 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0602-friend-requests-ii-who-has-the-most-friends.sql"
+  },
+  {
+    "id": "610",
+    "slug": "triangle-judgement",
+    "title": "Triangle Judgement",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "283 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0610-triangle-judgement.sql"
+  },
+  {
+    "id": "619",
+    "slug": "biggest-single-number",
+    "title": "Biggest Single Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "344 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0619-biggest-single-number.sql"
+  },
+  {
+    "id": "620",
+    "slug": "not-boring-movies",
+    "title": "Not Boring Movies",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "245 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/0620-not-boring-movies.sql"
+  },
+  {
+    "id": "626",
+    "slug": "exchange-seats",
+    "title": "Exchange Seats",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "489 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/0626-exchange-seats.sql"
+  },
+  {
+    "id": "1045",
+    "slug": "customers-who-bought-all-products",
+    "title": "Customers Who Bought All Products",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "511 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1045-customers-who-bought-all-products.sql"
+  },
+  {
+    "id": "1068",
+    "slug": "product-sales-analysis-i",
+    "title": "Product Sales Analysis I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1325 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1068-product-sales-analysis-i.sql"
+  },
+  {
+    "id": "1075",
+    "slug": "project-employees-i",
+    "title": "Project Employees I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "617 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1075-project-employees-i.sql"
+  },
+  {
+    "id": "1141",
+    "slug": "user-activity-for-the-past-30-days-i",
+    "title": "User Activity for the Past 30 Days I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "508 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1141-user-activity-for-the-past-30-days-i.sql"
+  },
+  {
+    "id": "1148",
+    "slug": "article-views-i",
+    "title": "Article Views I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "502 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1148-article-views-i.sql"
+  },
+  {
+    "id": "1164",
+    "slug": "product-price-at-a-given-date",
+    "title": "Product Price at a Given Date",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "666 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1164-product-price-at-a-given-date.sql"
+  },
+  {
+    "id": "1174",
+    "slug": "immediate-food-delivery-ii",
+    "title": "Immediate Food Delivery II",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "604 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1174-immediate-food-delivery-ii.sql"
+  },
+  {
+    "id": "1193",
+    "slug": "monthly-transactions-i",
+    "title": "Monthly Transactions I",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "628 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1193-monthly-transactions-i.sql"
+  },
+  {
+    "id": "1204",
+    "slug": "last-person-to-fit-in-the-bus",
+    "title": "Last Person to Fit in the Bus",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1684 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1204-last-person-to-fit-in-the-bus.sql"
+  },
+  {
+    "id": "1211",
+    "slug": "queries-quality-and-percentage",
+    "title": "Queries Quality and Percentage",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "340 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1211-queries-quality-and-percentage.sql"
+  },
+  {
+    "id": "1251",
+    "slug": "average-selling-price",
+    "title": "Average Selling Price",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "752 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1251-average-selling-price.sql"
+  },
+  {
+    "id": "1280",
+    "slug": "students-and-examinations",
+    "title": "Students and Examinations",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1240 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1280-students-and-examinations.sql"
+  },
+  {
+    "id": "1321",
+    "slug": "restaurant-growth",
+    "title": "Restaurant Growth",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "307 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1321-restaurant-growth.sql"
+  },
+  {
+    "id": "1327",
+    "slug": "list-the-products-ordered-in-a-period",
+    "title": "List the Products Ordered in a Period",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "625 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1327-list-the-products-ordered-in-a-period.sql"
+  },
+  {
+    "id": "1341",
+    "slug": "movie-rating",
+    "title": "Movie Rating",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1267 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1341-movie-rating.sql"
+  },
+  {
+    "id": "1378",
+    "slug": "replace-employee-id-with-the-unique-identifier",
+    "title": "Replace Employee ID With The Unique Identifier",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1177 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1378-replace-employee-id-with-the-unique-identifier.sql"
+  },
+  {
+    "id": "1484",
+    "slug": "group-sold-products-by-the-date",
+    "title": "Group Sold Products By The Date",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "423 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1484-group-sold-products-by-the-date.sql"
+  },
+  {
+    "id": "1517",
+    "slug": "find-users-with-valid-e-mails",
+    "title": "Find Users With Valid E-Mails",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1194 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1517-find-users-with-valid-e-mails.sql"
+  },
+  {
+    "id": "1527",
+    "slug": "patients-with-a-condition",
+    "title": "Patients With a Condition",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "346 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1527-patients-with-a-condition.sql"
+  },
+  {
+    "id": "1581",
+    "slug": "customer-who-visited-but-did-not-make-any-transactions",
+    "title": "Customer Who Visited but Did Not Make Any Transactions",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1425 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions.sql"
+  },
+  {
+    "id": "1633",
+    "slug": "percentage-of-users-attended-a-contest",
+    "title": "Percentage of Users Attended a Contest",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "907 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1633-percentage-of-users-attended-a-contest.sql"
+  },
+  {
+    "id": "1661",
+    "slug": "average-time-of-process-per-machine",
+    "title": "Average Time of Process per Machine",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "257 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1661-average-time-of-process-per-machine.sql"
+  },
+  {
+    "id": "1667",
+    "slug": "fix-names-in-a-table",
+    "title": "Fix Names in a Table",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "580 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1667-fix-names-in-a-table.sql"
+  },
+  {
+    "id": "1683",
+    "slug": "invalid-tweets",
+    "title": "Invalid Tweets",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "507 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1683-invalid-tweets.sql"
+  },
+  {
+    "id": "1729",
+    "slug": "find-followers-count",
+    "title": "Find Followers Count",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "569 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1729-find-followers-count.sql"
+  },
+  {
+    "id": "1731",
+    "slug": "the-number-of-employees-which-report-to-each-employee",
+    "title": "The Number of Employees Which Report to Each Employee",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "776 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1731-the-number-of-employees-which-report-to-each-employee.sql"
+  },
+  {
+    "id": "1757",
+    "slug": "recyclable-and-low-fat-products",
+    "title": "Recyclable and Low Fat Products",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "505 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1757-recyclable-and-low-fat-products.sql"
+  },
+  {
+    "id": "1789",
+    "slug": "primary-department-for-each-employee",
+    "title": "Primary Department for Each Employee",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "521 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1789-primary-department-for-each-employee.sql"
+  },
+  {
+    "id": "1907",
+    "slug": "count-salary-categories",
+    "title": "Count Salary Categories",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1634 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1907-count-salary-categories.sql"
+  },
+  {
+    "id": "1934",
+    "slug": "confirmation-rate",
+    "title": "Confirmation Rate",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "642 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Medium/1934-confirmation-rate.sql"
+  },
+  {
+    "id": "1978",
+    "slug": "employees-whose-manager-left-the-company",
+    "title": "Employees Whose Manager Left the Company",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "300 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/1978-employees-whose-manager-left-the-company.sql"
+  },
+  {
+    "id": "2356",
+    "slug": "number-of-unique-subjects-taught-by-each-teacher",
+    "title": "Number of Unique Subjects Taught by Each Teacher",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "579 ms",
+    "memory": "",
+    "timestamp": 1796860800,
+    "file": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher.sql"
   }
 ]
