@@ -56,6 +56,19 @@
     "file": "Easy/0181-employees-earning-more-than-their-managers.sql"
   },
   {
+    "id": "182",
+    "slug": "duplicate-emails",
+    "title": "Duplicate Emails",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "324 ms",
+    "memory": "0B",
+    "timestamp": 1796894495
+  },
+  {
     "id": "183",
     "slug": "customers-who-never-order",
     "title": "Customers Who Never Order",
