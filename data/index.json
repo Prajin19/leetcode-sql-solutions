@@ -307,6 +307,19 @@
     "file": "Easy/1068-product-sales-analysis-i.sql"
   },
   {
+    "id": "1070",
+    "slug": "product-sales-analysis-iii",
+    "title": "Product Sales Analysis III",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "760 ms",
+    "memory": "0B",
+    "timestamp": 1797486444
+  },
+  {
     "id": "1075",
     "slug": "project-employees-i",
     "title": "Project Employees I",
