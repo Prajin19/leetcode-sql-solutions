@@ -209,6 +209,19 @@
     "file": "Easy/0595-big-countries.sql"
   },
   {
+    "id": "596",
+    "slug": "classes-with-at-least-5-students",
+    "title": "Classes With at Least 5 Students",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "445 ms",
+    "memory": "0B",
+    "timestamp": 1797486662
+  },
+  {
     "id": "602",
     "slug": "friend-requests-ii-who-has-the-most-friends",
     "title": "Friend Requests II: Who Has the Most Friends",

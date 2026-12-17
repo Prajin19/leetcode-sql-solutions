@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=53%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=54%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;53+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;54+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-SQL-f89820?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Solved-53-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-35-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-54-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-36-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-17-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-1-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 35   | 66% |
-| 🟡 **Medium** | 17 | 32% |
+| 🟢 **Easy**   | 36   | 67% |
+| 🟡 **Medium** | 17 | 31% |
 | 🔴 **Hard**   | 1   | 2% |
-| **Total**     | **53** | 100% |
+| **Total**     | **54** | 100% |
 
 </div>
 
@@ -50,7 +50,7 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Database | `████████████████████` | 53 |
+| Database | `████████████████████` | 54 |
 
 ## 📁 Repository Structure
 
@@ -94,7 +94,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (35)</b></summary>
+<summary><b>🟢 Easy (36)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -107,6 +107,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | `Database` | 1158 ms | [SQL](Easy/0577-employee-bonus/Solution.sql) |
 | 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | `Database` | 471 ms | [SQL](Easy/0584-find-customer-referee/Solution.sql) |
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | `Database` | 250 ms | [SQL](Easy/0595-big-countries/Solution.sql) |
+| 596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | `Database` | 445 ms | [SQL](Easy/0596-classes-with-at-least-5-students/Solution.sql) |
 | 610 | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | `Database` | 283 ms | [SQL](Easy/0610-triangle-judgement/Solution.sql) |
 | 619 | [Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | `Database` | 344 ms | [SQL](Easy/0619-biggest-single-number/Solution.sql) |
 | 620 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | `Database` | 245 ms | [SQL](Easy/0620-not-boring-movies/Solution.sql) |
