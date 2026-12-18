@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00546B,55:00758F,100:F29111&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=54%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
 
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="90" alt="MySQL"/></p>
+
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00758F&center=true&vCenter=true&width=640&lines=SELECT+*+FROM+leetcode_solutions%3B;54+Accepted+MySQL+Queries+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;JOINs+%E2%80%A2+CTEs+%E2%80%A2+Window+Functions+%E2%80%A2+Subqueries;Clean%2C+Optimised%2C+Interview-Ready+SQL" alt="Typing SVG"/>
 </a>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="90" alt="MySQL"/>
 
 <br/>
 
