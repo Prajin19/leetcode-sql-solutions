@@ -3,7 +3,7 @@
 <img src="assets/sql-header.svg" width="100%" alt="mysql> SELECT difficulty, COUNT(*) FROM solutions: 55 accepted MySQL queries"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F29111&center=true&vCenter=true&width=720&lines=mysql%3E+USE+leetcode%3B;mysql%3E+SELECT+COUNT(*)+FROM+solved%3B+--+55;mysql%3E+SELECT+*+FROM+skills+WHERE+name+IN+('JOIN'%2C+'CTE'%2C+'WINDOW')%3B;Query+OK.+Clean%2C+optimised%2C+interview-ready+SQL." alt="mysql> session"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F29111&center=true&vCenter=true&width=720&lines=mysql%3E+SELECT+*+FROM+skills%3B;JOIN+%C2%B7+GROUP+BY+%C2%B7+Subqueries+%C2%B7+CTEs+%C2%B7+Windows;Query+OK%3A+clean%2C+set-based%2C+interview-ready+SQL" alt="mysql> session"/>
 </a>
 
 <br/>
