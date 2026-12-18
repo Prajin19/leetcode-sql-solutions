@@ -840,6 +840,19 @@
     ]
   },
   {
+    "id": "1407",
+    "slug": "top-travellers",
+    "title": "Top Travellers",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "787 ms",
+    "memory": "0B",
+    "timestamp": 1797573151
+  },
+  {
     "id": "1484",
     "slug": "group-sold-products-by-the-date",
     "title": "Group Sold Products By The Date",
