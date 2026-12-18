@@ -1070,6 +1070,19 @@
     ]
   },
   {
+    "id": "1741",
+    "slug": "find-total-time-spent-by-each-employee",
+    "title": "Find Total Time Spent by Each Employee",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "530 ms",
+    "memory": "0B",
+    "timestamp": 1797575460
+  },
+  {
     "id": "1757",
     "slug": "recyclable-and-low-fat-products",
     "title": "Recyclable and Low Fat Products",
