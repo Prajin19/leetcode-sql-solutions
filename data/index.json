@@ -1348,5 +1348,18 @@
       "ORDER BY",
       "WHERE filters"
     ]
+  },
+  {
+    "id": "3465",
+    "slug": "find-products-with-valid-serial-numbers",
+    "title": "Find Products with Valid Serial Numbers",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "372 ms",
+    "memory": "0B",
+    "timestamp": 1797584948
   }
 ]
