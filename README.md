@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=65%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=66%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;65+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;66+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-SQL-f89820?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Solved-65-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-47-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-66-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-48-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-17-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-1-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 47   | 72% |
+| 🟢 **Easy**   | 48   | 73% |
 | 🟡 **Medium** | 17 | 26% |
 | 🔴 **Hard**   | 1   | 2% |
-| **Total**     | **65** | 100% |
+| **Total**     | **66** | 100% |
 
 </div>
 
@@ -50,7 +50,7 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Database | `████████████████████` | 65 |
+| Database | `████████████████████` | 66 |
 
 ## 📁 Repository Structure
 
@@ -94,7 +94,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (47)</b></summary>
+<summary><b>🟢 Easy (48)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -143,6 +143,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1741 | [Find Total Time Spent by Each Employee](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | `Database` | 530 ms | [SQL](Easy/1741-find-total-time-spent-by-each-employee/Solution.sql) |
 | 1757 | [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) | `Database` | 505 ms | [SQL](Easy/1757-recyclable-and-low-fat-products/Solution.sql) |
 | 1789 | [Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/) | `Database` | 521 ms | [SQL](Easy/1789-primary-department-for-each-employee/Solution.sql) |
+| 1795 | [Rearrange Products Table](https://leetcode.com/problems/rearrange-products-table/) | `Database` | 463 ms | [SQL](Easy/1795-rearrange-products-table/Solution.sql) |
 | 1978 | [Employees Whose Manager Left the Company](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | `Database` | 300 ms | [SQL](Easy/1978-employees-whose-manager-left-the-company/Solution.sql) |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | `Database` | 579 ms | [SQL](Easy/2356-number-of-unique-subjects-taught-by-each-teacher/Solution.sql) |
 
