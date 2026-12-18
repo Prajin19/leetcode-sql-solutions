@@ -392,7 +392,14 @@
     "lang": "mysql",
     "runtime": "390 ms",
     "memory": "0B",
-    "timestamp": 1797601539
+    "timestamp": 1797601539,
+    "file": "Medium/0608-tree-node/Solution.sql",
+    "concepts": [
+      "Subquery",
+      "CASE / IF",
+      "NULL handling",
+      "DISTINCT"
+    ]
   },
   {
     "id": "610",
@@ -1373,7 +1380,12 @@
     "lang": "mysql",
     "runtime": "372 ms",
     "memory": "0B",
-    "timestamp": 1797584948
+    "timestamp": 1797584948,
+    "file": "Easy/3465-find-products-with-valid-serial-numbers/Solution.sql",
+    "concepts": [
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "3570",
@@ -1386,6 +1398,15 @@
     "lang": "mysql",
     "runtime": "458 ms",
     "memory": "0B",
-    "timestamp": 1797585345
+    "timestamp": 1797585345,
+    "file": "Easy/3570-find-books-with-no-available-copies/Solution.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "HAVING",
+      "CASE / IF",
+      "NULL handling",
+      "ORDER BY"
+    ]
   }
 ]
