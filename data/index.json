@@ -1361,5 +1361,18 @@
     "runtime": "372 ms",
     "memory": "0B",
     "timestamp": 1797584948
+  },
+  {
+    "id": "3570",
+    "slug": "find-books-with-no-available-copies",
+    "title": "Find Books with No Available Copies",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "458 ms",
+    "memory": "0B",
+    "timestamp": 1797585345
   }
 ]
