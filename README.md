@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F2A,55:00546B,100:00758F&height=210&section=header&text=LeetCode%20SQL%20Solutions&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=mysql%3E%20SELECT%20COUNT(*)%20FROM%20solved%3B%20%20--%2055%20rows&descAlignY=58&descSize=17" width="100%" alt="LeetCode SQL Solutions"/>
+<img src="assets/sql-header.svg" width="100%" alt="mysql> SELECT difficulty, COUNT(*) FROM solutions: 55 accepted MySQL queries"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F29111&center=true&vCenter=true&width=720&lines=mysql%3E+USE+leetcode%3B;mysql%3E+SELECT+COUNT(*)+FROM+solved%3B+--+55;mysql%3E+SELECT+*+FROM+skills+WHERE+name+IN+('JOIN'%2C+'CTE'%2C+'WINDOW')%3B;Query+OK.+Clean%2C+optimised%2C+interview-ready+SQL." alt="mysql> session"/>
@@ -238,6 +238,6 @@ New accepted queries are `INSERT`ed here automatically as soon as they pass on L
 
 `Query OK, 55 rows in set.` If this helped you, leave a ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00758F,55:00546B,100:0B1F2A&height=120&section=footer" width="100%" alt=""/>
+<img src="assets/sql-footer.svg" width="100%" alt="Query OK, 55 rows in set. Bye"/>
 
 </div>

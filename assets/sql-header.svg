@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="LeetCode SQL Solutions: 55 accepted MySQL queries">
+  <style>
+    text { font-family: 'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace; font-size: 13.5px; }
+    .ln { opacity: 0; animation: in .35s ease-out forwards; }
+    .p { fill: #F29111; font-weight: 700; } .c { fill: #CFEFFF; }
+    .dim { fill: #6FA8BF; } .tbl { fill: #3FA9C9; } .row { fill: #FFFFFF; }
+    .cur { fill: #CFEFFF; opacity: 0; animation: in .1s 4.16s forwards, blink 1s steps(1) 4.16s infinite; }
+    .title { font-size: 38px; font-weight: 800; fill: #FFFFFF; }
+    .sub { font-size: 15px; fill: #6FA8BF; } .big { font-size: 64px; font-weight: 800; fill: #F29111; }
+    .pill { font-size: 13px; font-weight: 700; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1F2A"/><stop offset="1" stop-color="#00384A"/></linearGradient>
+  </defs>
+  <rect width="900" height="100%" rx="14" fill="url(#g)"/>
+  <!-- terminal window -->
+  <rect x="18" y="18" width="540" height="308" rx="10" fill="#0B1F2A" stroke="#1E4A5E"/>
+  <path d="M18 28a10 10 0 0 1 10-10h520a10 10 0 0 1 10 10v20H18z" fill="#12303F"/>
+  <circle cx="38" cy="33" r="5.5" fill="#FF5F57"/><circle cx="56" cy="33" r="5.5" fill="#FEBC2E"/><circle cx="74" cy="33" r="5.5" fill="#28C840"/>
+  <text x="288" y="37" text-anchor="middle" class="sub" style="font-size:12.5px">mysql — Prajin19@leetcode</text>
+    <text x="34" y="78.0" class="ln" style="animation-delay:0.00s" xml:space="preserve"><tspan class="p">mysql&gt;</tspan><tspan class="c"> USE leetcode;</tspan></text>
+    <text x="34" y="95.5" class="ln dim" style="animation-delay:0.32s" xml:space="preserve">Database changed</text>
+    <text x="34" y="113.0" class="ln" style="animation-delay:0.64s" xml:space="preserve"><tspan class="p">mysql&gt;</tspan><tspan class="c"> SELECT difficulty, COUNT(*) AS solved, share</tspan></text>
+    <text x="34" y="130.5" class="ln" style="animation-delay:0.96s" xml:space="preserve"><tspan class="p">    -&gt;</tspan><tspan class="c">   FROM solutions GROUP BY difficulty WITH ROLLUP;</tspan></text>
+    <text x="34" y="148.0" class="ln tbl" style="animation-delay:1.28s" xml:space="preserve">+------------+--------+-------+</text>
+    <text x="34" y="165.5" class="ln row" style="animation-delay:1.60s" xml:space="preserve">| difficulty | solved | share |</text>
+    <text x="34" y="183.0" class="ln tbl" style="animation-delay:1.92s" xml:space="preserve">+------------+--------+-------+</text>
+    <text x="34" y="200.5" class="ln row" style="animation-delay:2.24s" xml:space="preserve">| Easy       |     37 |   67% |</text>
+    <text x="34" y="218.0" class="ln row" style="animation-delay:2.56s" xml:space="preserve">| Medium     |     17 |   31% |</text>
+    <text x="34" y="235.5" class="ln row" style="animation-delay:2.88s" xml:space="preserve">| Hard       |      1 |    2% |</text>
+    <text x="34" y="253.0" class="ln row" style="animation-delay:3.20s" xml:space="preserve">| TOTAL      |     55 |  100% |</text>
+    <text x="34" y="270.5" class="ln tbl" style="animation-delay:3.52s" xml:space="preserve">+------------+--------+-------+</text>
+    <text x="34" y="288.0" class="ln dim" style="animation-delay:3.84s" xml:space="preserve">4 rows in set (0.00 sec)</text>
+  <text x="34" y="305.5" class="ln" style="animation-delay:4.16s"><tspan class="p">mysql&gt;</tspan></text>
+  <rect class="cur" x="96" y="293.5" width="9" height="15"/>
+  <!-- title -->
+  <text x="730" y="135" text-anchor="middle" class="title">LeetCode SQL</text>
+  <text x="730" y="177" text-anchor="middle" class="title">Solutions</text>
+  <text x="730" y="245" text-anchor="middle" class="big">55</text>
+  <text x="730" y="271" text-anchor="middle" class="sub">accepted MySQL queries</text>
+</svg>
