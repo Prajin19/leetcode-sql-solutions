@@ -346,6 +346,19 @@
     ]
   },
   {
+    "id": "607",
+    "slug": "sales-person",
+    "title": "Sales Person",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1183 ms",
+    "memory": "0B",
+    "timestamp": 1797568828
+  },
+  {
     "id": "610",
     "slug": "triangle-judgement",
     "title": "Triangle Judgement",
