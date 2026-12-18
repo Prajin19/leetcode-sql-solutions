@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=72%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=73%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;72+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;73+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-SQL-f89820?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Solved-72-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-73-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-54-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-17-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-18-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-1-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -39,10 +39,10 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 54   | 75% |
-| 🟡 **Medium** | 17 | 24% |
+| 🟢 **Easy**   | 54   | 74% |
+| 🟡 **Medium** | 18 | 25% |
 | 🔴 **Hard**   | 1   | 1% |
-| **Total**     | **72** | 100% |
+| **Total**     | **73** | 100% |
 
 </div>
 
@@ -50,7 +50,7 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Database | `████████████████████` | 72 |
+| Database | `████████████████████` | 73 |
 
 ## 📁 Repository Structure
 
@@ -156,7 +156,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (17)</b></summary>
+<summary><b>🟡 Medium (18)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -166,6 +166,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | `Database` | 319 ms | [SQL](Medium/0570-managers-with-at-least-5-direct-reports/Solution.sql) |
 | 585 | [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | `Database` | 527 ms | [SQL](Medium/0585-investments-in-2016/Solution.sql) |
 | 602 | [Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | `Database` | 332 ms | [SQL](Medium/0602-friend-requests-ii-who-has-the-most-friends/Solution.sql) |
+| 608 | [Tree Node](https://leetcode.com/problems/tree-node/) | `Database` | 390 ms | [SQL](Medium/0608-tree-node/Solution.sql) |
 | 626 | [Exchange Seats](https://leetcode.com/problems/exchange-seats/) | `Database` | 489 ms | [SQL](Medium/0626-exchange-seats/Solution.sql) |
 | 1045 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | `Database` | 511 ms | [SQL](Medium/1045-customers-who-bought-all-products/Solution.sql) |
 | 1070 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | `Database` | 760 ms | [SQL](Medium/1070-product-sales-analysis-iii/Solution.sql) |

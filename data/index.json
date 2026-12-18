@@ -382,6 +382,19 @@
     ]
   },
   {
+    "id": "608",
+    "slug": "tree-node",
+    "title": "Tree Node",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "390 ms",
+    "memory": "0B",
+    "timestamp": 1797601539
+  },
+  {
     "id": "610",
     "slug": "triangle-judgement",
     "title": "Triangle Judgement",
