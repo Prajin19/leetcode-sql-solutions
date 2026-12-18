@@ -1198,6 +1198,19 @@
     ]
   },
   {
+    "id": "1965",
+    "slug": "employees-with-missing-information",
+    "title": "Employees With Missing Information",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "503 ms",
+    "memory": "0B",
+    "timestamp": 1797578831
+  },
+  {
     "id": "1978",
     "slug": "employees-whose-manager-left-the-company",
     "title": "Employees Whose Manager Left the Company",
