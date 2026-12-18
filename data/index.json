@@ -536,6 +536,19 @@
     ]
   },
   {
+    "id": "1084",
+    "slug": "sales-analysis-iii",
+    "title": "Sales Analysis III",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "1070 ms",
+    "memory": "0B",
+    "timestamp": 1797570176
+  },
+  {
     "id": "1141",
     "slug": "user-activity-for-the-past-30-days-i",
     "title": "User Activity for the Past 30 Days I",
