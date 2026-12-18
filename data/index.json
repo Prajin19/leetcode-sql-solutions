@@ -11,7 +11,11 @@
     "runtime": "529 ms",
     "memory": "",
     "timestamp": 1793145600,
-    "file": "Easy/0175-combine-two-tables.sql"
+    "file": "Easy/0175-combine-two-tables.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN"
+    ]
   },
   {
     "id": "176",
@@ -25,7 +29,13 @@
     "runtime": "242 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0176-second-highest-salary.sql"
+    "file": "Medium/0176-second-highest-salary.sql",
+    "concepts": [
+      "Subquery",
+      "DISTINCT",
+      "LIMIT / OFFSET",
+      "ORDER BY"
+    ]
   },
   {
     "id": "180",
@@ -39,7 +49,13 @@
     "runtime": "518 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0180-consecutive-numbers.sql"
+    "file": "Medium/0180-consecutive-numbers.sql",
+    "concepts": [
+      "CTE (WITH)",
+      "Window function",
+      "DISTINCT",
+      "WHERE filters"
+    ]
   },
   {
     "id": "181",
@@ -53,7 +69,11 @@
     "runtime": "391 ms",
     "memory": "",
     "timestamp": 1796256000,
-    "file": "Easy/0181-employees-earning-more-than-their-managers.sql"
+    "file": "Easy/0181-employees-earning-more-than-their-managers.sql",
+    "concepts": [
+      "JOIN",
+      "WHERE filters"
+    ]
   },
   {
     "id": "182",
@@ -66,7 +86,12 @@
     "lang": "mysql",
     "runtime": "324 ms",
     "memory": "0B",
-    "timestamp": 1796894495
+    "timestamp": 1796894495,
+    "file": "Easy/0182-duplicate-emails/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING"
+    ]
   },
   {
     "id": "183",
@@ -80,7 +105,11 @@
     "runtime": "469 ms",
     "memory": "0B",
     "timestamp": 1796893136,
-    "file": "Easy/0183-customers-who-never-order/Solution.sql"
+    "file": "Easy/0183-customers-who-never-order/Solution.sql",
+    "concepts": [
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "185",
@@ -94,7 +123,15 @@
     "runtime": "938 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Hard/0185-department-top-three-salaries.sql"
+    "file": "Hard/0185-department-top-three-salaries.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "CTE (WITH)",
+      "Window function",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "196",
@@ -108,7 +145,11 @@
     "runtime": "750 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0196-delete-duplicate-emails.sql"
+    "file": "Easy/0196-delete-duplicate-emails.sql",
+    "concepts": [
+      "DELETE / UPDATE",
+      "WHERE filters"
+    ]
   },
   {
     "id": "197",
@@ -122,7 +163,12 @@
     "runtime": "430 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0197-rising-temperature.sql"
+    "file": "Easy/0197-rising-temperature.sql",
+    "concepts": [
+      "JOIN",
+      "Date functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "550",
@@ -136,7 +182,15 @@
     "runtime": "551 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0550-game-play-analysis-iv.sql"
+    "file": "Medium/0550-game-play-analysis-iv.sql",
+    "concepts": [
+      "GROUP BY",
+      "Subquery",
+      "Date functions",
+      "DISTINCT",
+      "Math functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "570",
@@ -150,7 +204,12 @@
     "runtime": "319 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0570-managers-with-at-least-5-direct-reports.sql"
+    "file": "Medium/0570-managers-with-at-least-5-direct-reports.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "HAVING"
+    ]
   },
   {
     "id": "577",
@@ -164,7 +223,13 @@
     "runtime": "1158 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0577-employee-bonus.sql"
+    "file": "Easy/0577-employee-bonus.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "NULL handling",
+      "WHERE filters"
+    ]
   },
   {
     "id": "584",
@@ -178,7 +243,11 @@
     "runtime": "471 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0584-find-customer-referee.sql"
+    "file": "Easy/0584-find-customer-referee.sql",
+    "concepts": [
+      "NULL handling",
+      "WHERE filters"
+    ]
   },
   {
     "id": "585",
@@ -192,7 +261,14 @@
     "runtime": "527 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0585-investments-in-2016.sql"
+    "file": "Medium/0585-investments-in-2016.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING",
+      "Subquery",
+      "Math functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "586",
@@ -205,7 +281,13 @@
     "lang": "mysql",
     "runtime": "385 ms",
     "memory": "0B",
-    "timestamp": 1797565995
+    "timestamp": 1797565995,
+    "file": "Easy/0586-customer-placing-the-largest-number-of-orders/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "LIMIT / OFFSET",
+      "ORDER BY"
+    ]
   },
   {
     "id": "595",
@@ -219,7 +301,10 @@
     "runtime": "250 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0595-big-countries.sql"
+    "file": "Easy/0595-big-countries.sql",
+    "concepts": [
+      "WHERE filters"
+    ]
   },
   {
     "id": "596",
@@ -232,7 +317,12 @@
     "lang": "mysql",
     "runtime": "445 ms",
     "memory": "0B",
-    "timestamp": 1797486662
+    "timestamp": 1797486662,
+    "file": "Easy/0596-classes-with-at-least-5-students/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING"
+    ]
   },
   {
     "id": "602",
@@ -246,7 +336,14 @@
     "runtime": "332 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0602-friend-requests-ii-who-has-the-most-friends.sql"
+    "file": "Medium/0602-friend-requests-ii-who-has-the-most-friends.sql",
+    "concepts": [
+      "GROUP BY",
+      "CTE (WITH)",
+      "UNION",
+      "LIMIT / OFFSET",
+      "ORDER BY"
+    ]
   },
   {
     "id": "610",
@@ -260,7 +357,10 @@
     "runtime": "283 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0610-triangle-judgement.sql"
+    "file": "Easy/0610-triangle-judgement.sql",
+    "concepts": [
+      "CASE / IF"
+    ]
   },
   {
     "id": "619",
@@ -274,7 +374,13 @@
     "runtime": "344 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0619-biggest-single-number.sql"
+    "file": "Easy/0619-biggest-single-number.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING",
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "620",
@@ -288,7 +394,12 @@
     "runtime": "245 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/0620-not-boring-movies.sql"
+    "file": "Easy/0620-not-boring-movies.sql",
+    "concepts": [
+      "Math functions",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "626",
@@ -302,7 +413,12 @@
     "runtime": "489 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/0626-exchange-seats.sql"
+    "file": "Medium/0626-exchange-seats.sql",
+    "concepts": [
+      "Subquery",
+      "CASE / IF",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1045",
@@ -316,7 +432,13 @@
     "runtime": "511 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1045-customers-who-bought-all-products.sql"
+    "file": "Medium/1045-customers-who-bought-all-products.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING",
+      "Subquery",
+      "DISTINCT"
+    ]
   },
   {
     "id": "1068",
@@ -330,7 +452,10 @@
     "runtime": "1325 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1068-product-sales-analysis-i.sql"
+    "file": "Easy/1068-product-sales-analysis-i.sql",
+    "concepts": [
+      "JOIN"
+    ]
   },
   {
     "id": "1070",
@@ -343,7 +468,13 @@
     "lang": "mysql",
     "runtime": "760 ms",
     "memory": "0B",
-    "timestamp": 1797486444
+    "timestamp": 1797486444,
+    "file": "Medium/1070-product-sales-analysis-iii/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1075",
@@ -357,7 +488,13 @@
     "runtime": "617 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1075-project-employees-i.sql"
+    "file": "Easy/1075-project-employees-i.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "Math functions"
+    ]
   },
   {
     "id": "1141",
@@ -371,7 +508,13 @@
     "runtime": "508 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1141-user-activity-for-the-past-30-days-i.sql"
+    "file": "Easy/1141-user-activity-for-the-past-30-days-i.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING",
+      "Date functions",
+      "DISTINCT"
+    ]
   },
   {
     "id": "1148",
@@ -385,7 +528,12 @@
     "runtime": "502 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1148-article-views-i.sql"
+    "file": "Easy/1148-article-views-i.sql",
+    "concepts": [
+      "DISTINCT",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1164",
@@ -399,7 +547,15 @@
     "runtime": "666 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1164-product-price-at-a-given-date.sql"
+    "file": "Medium/1164-product-price-at-a-given-date.sql",
+    "concepts": [
+      "Subquery",
+      "NULL handling",
+      "DISTINCT",
+      "LIMIT / OFFSET",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1174",
@@ -413,7 +569,13 @@
     "runtime": "604 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1174-immediate-food-delivery-ii.sql"
+    "file": "Medium/1174-immediate-food-delivery-ii.sql",
+    "concepts": [
+      "GROUP BY",
+      "Subquery",
+      "Math functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1193",
@@ -427,7 +589,12 @@
     "runtime": "628 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1193-monthly-transactions-i.sql"
+    "file": "Medium/1193-monthly-transactions-i.sql",
+    "concepts": [
+      "GROUP BY",
+      "CASE / IF",
+      "String functions"
+    ]
   },
   {
     "id": "1204",
@@ -441,7 +608,14 @@
     "runtime": "1684 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1204-last-person-to-fit-in-the-bus.sql"
+    "file": "Medium/1204-last-person-to-fit-in-the-bus.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "HAVING",
+      "LIMIT / OFFSET",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1211",
@@ -455,7 +629,13 @@
     "runtime": "340 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1211-queries-quality-and-percentage.sql"
+    "file": "Easy/1211-queries-quality-and-percentage.sql",
+    "concepts": [
+      "GROUP BY",
+      "NULL handling",
+      "Math functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1251",
@@ -469,7 +649,14 @@
     "runtime": "752 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1251-average-selling-price.sql"
+    "file": "Easy/1251-average-selling-price.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "NULL handling",
+      "Math functions"
+    ]
   },
   {
     "id": "1280",
@@ -483,7 +670,13 @@
     "runtime": "1240 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1280-students-and-examinations.sql"
+    "file": "Easy/1280-students-and-examinations.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1321",
@@ -497,7 +690,14 @@
     "runtime": "307 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1321-restaurant-growth.sql"
+    "file": "Medium/1321-restaurant-growth.sql",
+    "concepts": [
+      "GROUP BY",
+      "Subquery",
+      "Date functions",
+      "Math functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1327",
@@ -511,7 +711,14 @@
     "runtime": "625 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1327-list-the-products-ordered-in-a-period.sql"
+    "file": "Easy/1327-list-the-products-ordered-in-a-period.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "HAVING",
+      "Date functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1341",
@@ -525,7 +732,16 @@
     "runtime": "1267 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1341-movie-rating.sql"
+    "file": "Medium/1341-movie-rating.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "Subquery",
+      "UNION",
+      "LIMIT / OFFSET",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1378",
@@ -539,7 +755,11 @@
     "runtime": "1177 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1378-replace-employee-id-with-the-unique-identifier.sql"
+    "file": "Easy/1378-replace-employee-id-with-the-unique-identifier.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN"
+    ]
   },
   {
     "id": "1484",
@@ -553,7 +773,13 @@
     "runtime": "423 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1484-group-sold-products-by-the-date.sql"
+    "file": "Easy/1484-group-sold-products-by-the-date.sql",
+    "concepts": [
+      "GROUP BY",
+      "String functions",
+      "DISTINCT",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1517",
@@ -567,7 +793,11 @@
     "runtime": "1194 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1517-find-users-with-valid-e-mails.sql"
+    "file": "Easy/1517-find-users-with-valid-e-mails.sql",
+    "concepts": [
+      "LIKE / REGEXP",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1527",
@@ -581,7 +811,11 @@
     "runtime": "346 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1527-patients-with-a-condition.sql"
+    "file": "Easy/1527-patients-with-a-condition.sql",
+    "concepts": [
+      "LIKE / REGEXP",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1581",
@@ -595,7 +829,14 @@
     "runtime": "1425 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions.sql"
+    "file": "Easy/1581-customer-who-visited-but-did-not-make-any-transactions.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "NULL handling",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1633",
@@ -609,7 +850,14 @@
     "runtime": "907 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1633-percentage-of-users-attended-a-contest.sql"
+    "file": "Easy/1633-percentage-of-users-attended-a-contest.sql",
+    "concepts": [
+      "GROUP BY",
+      "Subquery",
+      "DISTINCT",
+      "Math functions",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1661",
@@ -623,7 +871,12 @@
     "runtime": "257 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1661-average-time-of-process-per-machine.sql"
+    "file": "Easy/1661-average-time-of-process-per-machine.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "Math functions"
+    ]
   },
   {
     "id": "1667",
@@ -637,7 +890,11 @@
     "runtime": "580 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1667-fix-names-in-a-table.sql"
+    "file": "Easy/1667-fix-names-in-a-table.sql",
+    "concepts": [
+      "String functions",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1683",
@@ -651,7 +908,11 @@
     "runtime": "507 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1683-invalid-tweets.sql"
+    "file": "Easy/1683-invalid-tweets.sql",
+    "concepts": [
+      "String functions",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1729",
@@ -665,7 +926,11 @@
     "runtime": "569 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1729-find-followers-count.sql"
+    "file": "Easy/1729-find-followers-count.sql",
+    "concepts": [
+      "GROUP BY",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1731",
@@ -679,7 +944,13 @@
     "runtime": "776 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1731-the-number-of-employees-which-report-to-each-employee.sql"
+    "file": "Easy/1731-the-number-of-employees-which-report-to-each-employee.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "Math functions",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1757",
@@ -693,7 +964,10 @@
     "runtime": "505 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1757-recyclable-and-low-fat-products.sql"
+    "file": "Easy/1757-recyclable-and-low-fat-products.sql",
+    "concepts": [
+      "WHERE filters"
+    ]
   },
   {
     "id": "1789",
@@ -707,7 +981,13 @@
     "runtime": "521 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1789-primary-department-for-each-employee.sql"
+    "file": "Easy/1789-primary-department-for-each-employee.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING",
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1907",
@@ -721,7 +1001,11 @@
     "runtime": "1634 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1907-count-salary-categories.sql"
+    "file": "Medium/1907-count-salary-categories.sql",
+    "concepts": [
+      "CASE / IF",
+      "UNION"
+    ]
   },
   {
     "id": "1934",
@@ -735,7 +1019,14 @@
     "runtime": "642 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Medium/1934-confirmation-rate.sql"
+    "file": "Medium/1934-confirmation-rate.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "CASE / IF",
+      "Math functions"
+    ]
   },
   {
     "id": "1978",
@@ -749,7 +1040,14 @@
     "runtime": "300 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/1978-employees-whose-manager-left-the-company.sql"
+    "file": "Easy/1978-employees-whose-manager-left-the-company.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "NULL handling",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "2356",
@@ -763,6 +1061,10 @@
     "runtime": "579 ms",
     "memory": "",
     "timestamp": 1796860800,
-    "file": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher.sql"
+    "file": "Easy/2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+    "concepts": [
+      "GROUP BY",
+      "DISTINCT"
+    ]
   }
 ]
