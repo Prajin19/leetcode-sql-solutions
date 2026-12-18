@@ -930,6 +930,19 @@
     ]
   },
   {
+    "id": "1587",
+    "slug": "bank-account-summary-ii",
+    "title": "Bank Account Summary II",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "644 ms",
+    "memory": "0B",
+    "timestamp": 1797573573
+  },
+  {
     "id": "1633",
     "slug": "percentage-of-users-attended-a-contest",
     "title": "Percentage of Users Attended a Contest",
