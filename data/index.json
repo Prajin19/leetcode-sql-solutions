@@ -195,6 +195,19 @@
     "file": "Medium/0585-investments-in-2016.sql"
   },
   {
+    "id": "586",
+    "slug": "customer-placing-the-largest-number-of-orders",
+    "title": "Customer Placing the Largest Number of Orders",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "385 ms",
+    "memory": "0B",
+    "timestamp": 1797565995
+  },
+  {
     "id": "595",
     "slug": "big-countries",
     "title": "Big Countries",
