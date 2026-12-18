@@ -38,6 +38,23 @@
     ]
   },
   {
+    "id": "178",
+    "slug": "rank-scores",
+    "title": "Rank Scores",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "275 ms",
+    "memory": "0B",
+    "timestamp": 1797603723,
+    "concepts": [
+      "Window function",
+      "ORDER BY"
+    ]
+  },
+  {
     "id": "180",
     "slug": "consecutive-numbers",
     "title": "Consecutive Numbers",

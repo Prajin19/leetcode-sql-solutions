@@ -1,7 +1,7 @@
 <!-- lgs-readme:2 -->
 <div align="center">
 
-<img src="assets/sql-header.svg" width="100%" alt="mysql> SELECT difficulty, COUNT(*) FROM solutions: 74 accepted MySQL queries"/>
+<img src="assets/sql-header.svg" width="100%" alt="mysql> SELECT difficulty, COUNT(*) FROM solutions: 75 accepted MySQL queries"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F29111&center=true&vCenter=true&width=720&lines=mysql%3E+SELECT+*+FROM+skills%3B;JOIN+%C2%B7+GROUP+BY+%C2%B7+Subqueries+%C2%B7+CTEs+%C2%B7+Windows;Query+OK%3A+clean%2C+set-based%2C+interview-ready+SQL" alt="mysql> session"/>
@@ -10,9 +10,9 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Dialect-MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Solved-74-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-75-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-54-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-19-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-20-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-1-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -27,7 +27,7 @@
 --   Repository : leetcode-sql-solutions
 --   Author     : Prajin19  (https://leetcode.com/u/Prajin19/)
 --   Dialect    : MySQL
---   Contents   : 74 accepted LeetCode database solutions
+--   Contents   : 75 accepted LeetCode database solutions
 --   Updated    : December 2026
 -- ==============================================================
 ```
@@ -47,10 +47,10 @@ mysql> SELECT difficulty, COUNT(*) AS solved, share
 +------------+--------+-------+
 | difficulty | solved | share |
 +------------+--------+-------+
-| Easy       |     54 |   73% |
-| Medium     |     19 |   26% |
+| Easy       |     54 |   72% |
+| Medium     |     20 |   27% |
 | Hard       |      1 |    1% |
-| TOTAL      |     74 |  100% |
+| TOTAL      |     75 |  100% |
 +------------+--------+-------+
 4 rows in set (0.00 sec)
 ```
@@ -74,7 +74,7 @@ mysql> SELECT concept, COUNT(*) AS problems
 | GROUP BY          |       40 | ████████████████████ |
 | WHERE filters     |       36 | ██████████████████░░ |
 | JOIN              |       25 | █████████████░░░░░░░ |
-| ORDER BY          |       23 | ████████████░░░░░░░░ |
+| ORDER BY          |       24 | ████████████░░░░░░░░ |
 | Subquery          |       20 | ██████████░░░░░░░░░░ |
 | HAVING            |       13 | ███████░░░░░░░░░░░░░ |
 | DISTINCT          |       12 | ██████░░░░░░░░░░░░░░ |
@@ -88,8 +88,8 @@ mysql> SELECT concept, COUNT(*) AS problems
 | LIKE / REGEXP     |        4 | ██░░░░░░░░░░░░░░░░░░ |
 | String functions  |        4 | ██░░░░░░░░░░░░░░░░░░ |
 | CTE (WITH)        |        3 | ██░░░░░░░░░░░░░░░░░░ |
+| Window function   |        3 | ██░░░░░░░░░░░░░░░░░░ |
 | DELETE / UPDATE   |        2 | █░░░░░░░░░░░░░░░░░░░ |
-| Window function   |        2 | █░░░░░░░░░░░░░░░░░░░ |
 +-------------------+----------+----------------------+
 19 rows in set (0.00 sec)
 ```
@@ -104,7 +104,7 @@ mysql> SHOW TABLES;
 | Tables_in_leetcode_sql_solutions |
 +----------------------------------+
 | Easy  (54 queries)               |
-| Medium  (19 queries)             |
+| Medium  (20 queries)             |
 | Hard  (1 query)                  |
 +----------------------------------+
 3 rows in set (0.00 sec)
@@ -200,11 +200,12 @@ SELECT ...
 </details>
 
 <details>
-<summary><b>🟡 <code>SELECT * FROM solutions WHERE difficulty = 'Medium';</code></b> — 19 rows in set</summary>
+<summary><b>🟡 <code>SELECT * FROM solutions WHERE difficulty = 'Medium';</code></b> — 20 rows in set</summary>
 
 | id | Problem | Concepts | Runtime | Query |
 |---:|:--------|:---------|:-------:|:-----:|
 | 176 | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | `Subquery` `DISTINCT` `LIMIT / OFFSET` | 242 ms | [`.sql`](Medium/0176-second-highest-salary.sql) |
+| 178 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | `Window function` `ORDER BY` | 275 ms | [`.sql`](Medium/0178-rank-scores/Solution.sql) |
 | 180 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | `CTE (WITH)` `Window function` `DISTINCT` | 518 ms | [`.sql`](Medium/0180-consecutive-numbers.sql) |
 | 184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | `JOIN` `GROUP BY` `Subquery` | 512 ms | [`.sql`](Medium/0184-department-highest-salary/Solution.sql) |
 | 550 | [Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | `GROUP BY` `Subquery` `Date functions` | 551 ms | [`.sql`](Medium/0550-game-play-analysis-iv.sql) |
@@ -256,8 +257,8 @@ New accepted queries are `INSERT`ed here automatically as soon as they pass on L
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://github.com/Prajin19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-`Query OK, 74 rows in set.` If this helped you, leave a ⭐
+`Query OK, 75 rows in set.` If this helped you, leave a ⭐
 
-<img src="assets/sql-footer.svg" width="100%" alt="Query OK, 74 rows in set. Bye"/>
+<img src="assets/sql-footer.svg" width="100%" alt="Query OK, 75 rows in set. Bye"/>
 
 </div>
