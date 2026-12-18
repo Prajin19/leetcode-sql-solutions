@@ -1146,6 +1146,19 @@
     "timestamp": 1797577940
   },
   {
+    "id": "1890",
+    "slug": "the-latest-login-in-2020",
+    "title": "The Latest Login in 2020",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "526 ms",
+    "memory": "0B",
+    "timestamp": 1797578330
+  },
+  {
     "id": "1907",
     "slug": "count-salary-categories",
     "title": "Count Salary Categories",
