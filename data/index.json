@@ -1133,6 +1133,19 @@
     "timestamp": 1797577653
   },
   {
+    "id": "1873",
+    "slug": "calculate-special-bonus",
+    "title": "Calculate Special Bonus",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "586 ms",
+    "memory": "0B",
+    "timestamp": 1797577940
+  },
+  {
     "id": "1907",
     "slug": "count-salary-categories",
     "title": "Count Salary Categories",
