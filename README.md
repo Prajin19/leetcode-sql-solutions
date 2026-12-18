@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=60%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=SQL%20LeetCode%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=61%20LeetCode%20problems%20solved%20in%20SQL&descAlignY=58&descSize=18" width="100%" alt="SQL LeetCode Solutions"/>
 
 <a href="https://github.com/Prajin19/leetcode-sql-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;60+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=SQL+Solutions+to+LeetCode+Problems;61+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-SQL-f89820?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Solved-60-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-42-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-61-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-43-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-17-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-1-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 42   | 70% |
+| 🟢 **Easy**   | 43   | 70% |
 | 🟡 **Medium** | 17 | 28% |
 | 🔴 **Hard**   | 1   | 2% |
-| **Total**     | **60** | 100% |
+| **Total**     | **61** | 100% |
 
 </div>
 
@@ -50,7 +50,7 @@ A curated collection of my **accepted SQL solutions** to LeetCode problems, writ
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Database | `████████████████████` | 60 |
+| Database | `████████████████████` | 61 |
 
 ## 📁 Repository Structure
 
@@ -94,7 +94,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (42)</b></summary>
+<summary><b>🟢 Easy (43)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -121,6 +121,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1084 | [Sales Analysis III](https://leetcode.com/problems/sales-analysis-iii/) | `Database` | 1070 ms | [SQL](Easy/1084-sales-analysis-iii/Solution.sql) |
 | 1141 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | `Database` | 508 ms | [SQL](Easy/1141-user-activity-for-the-past-30-days-i/Solution.sql) |
 | 1148 | [Article Views I](https://leetcode.com/problems/article-views-i/) | `Database` | 502 ms | [SQL](Easy/1148-article-views-i/Solution.sql) |
+| 1179 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | `Database` | 553 ms | [SQL](Easy/1179-reformat-department-table/Solution.sql) |
 | 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | `Database` | 340 ms | [SQL](Easy/1211-queries-quality-and-percentage/Solution.sql) |
 | 1251 | [Average Selling Price](https://leetcode.com/problems/average-selling-price/) | `Database` | 752 ms | [SQL](Easy/1251-average-selling-price/Solution.sql) |
 | 1280 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | `Database` | 1240 ms | [SQL](Easy/1280-students-and-examinations/Solution.sql) |
