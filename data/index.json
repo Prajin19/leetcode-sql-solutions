@@ -112,6 +112,25 @@
     ]
   },
   {
+    "id": "184",
+    "slug": "department-highest-salary",
+    "title": "Department Highest Salary",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "512 ms",
+    "memory": "0B",
+    "timestamp": 1797603386,
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "Subquery",
+      "WHERE filters"
+    ]
+  },
+  {
     "id": "185",
     "slug": "department-top-three-salaries",
     "title": "Department Top Three Salaries",
