@@ -181,7 +181,11 @@
     "lang": "mysql",
     "runtime": "766 ms",
     "memory": "0B",
-    "timestamp": 1797570308
+    "timestamp": 1797570308,
+    "file": "Easy/0511-game-play-analysis-i/Solution.sql",
+    "concepts": [
+      "GROUP BY"
+    ]
   },
   {
     "id": "550",
@@ -369,7 +373,13 @@
     "lang": "mysql",
     "runtime": "1183 ms",
     "memory": "0B",
-    "timestamp": 1797568828
+    "timestamp": 1797568828,
+    "file": "Easy/0607-sales-person/Solution.sql",
+    "concepts": [
+      "JOIN",
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "610",
@@ -457,7 +467,12 @@
     "lang": "mysql",
     "runtime": "224 ms",
     "memory": "0B",
-    "timestamp": 1797569359
+    "timestamp": 1797569359,
+    "file": "Easy/0627-swap-sex-of-employees/Solution.sql",
+    "concepts": [
+      "CASE / IF",
+      "DELETE / UPDATE"
+    ]
   },
   {
     "id": "1045",
@@ -490,7 +505,12 @@
     "lang": "mysql",
     "runtime": "322 ms",
     "memory": "0B",
-    "timestamp": 1797569673
+    "timestamp": 1797569673,
+    "file": "Easy/1050-actors-and-directors-who-cooperated-at-least-three-times/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "HAVING"
+    ]
   },
   {
     "id": "1068",
@@ -559,7 +579,12 @@
     "lang": "mysql",
     "runtime": "1070 ms",
     "memory": "0B",
-    "timestamp": 1797570176
+    "timestamp": 1797570176,
+    "file": "Easy/1084-sales-analysis-iii/Solution.sql",
+    "concepts": [
+      "Subquery",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1141",
@@ -653,7 +678,12 @@
     "lang": "mysql",
     "runtime": "553 ms",
     "memory": "0B",
-    "timestamp": 1797572037
+    "timestamp": 1797572037,
+    "file": "Easy/1179-reformat-department-table/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "CASE / IF"
+    ]
   },
   {
     "id": "1193",
@@ -850,7 +880,15 @@
     "lang": "mysql",
     "runtime": "787 ms",
     "memory": "0B",
-    "timestamp": 1797573151
+    "timestamp": 1797573151,
+    "file": "Easy/1407-top-travellers/Solution.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "GROUP BY",
+      "NULL handling",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1484",
@@ -940,7 +978,13 @@
     "lang": "mysql",
     "runtime": "644 ms",
     "memory": "0B",
-    "timestamp": 1797573573
+    "timestamp": 1797573573,
+    "file": "Easy/1587-bank-account-summary-ii/Solution.sql",
+    "concepts": [
+      "JOIN",
+      "GROUP BY",
+      "HAVING"
+    ]
   },
   {
     "id": "1633",
@@ -1029,7 +1073,12 @@
     "lang": "mysql",
     "runtime": "446 ms",
     "memory": "0B",
-    "timestamp": 1797574991
+    "timestamp": 1797574991,
+    "file": "Easy/1693-daily-leads-and-partners/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "DISTINCT"
+    ]
   },
   {
     "id": "1729",
@@ -1080,7 +1129,11 @@
     "lang": "mysql",
     "runtime": "530 ms",
     "memory": "0B",
-    "timestamp": 1797575460
+    "timestamp": 1797575460,
+    "file": "Easy/1741-find-total-time-spent-by-each-employee/Solution.sql",
+    "concepts": [
+      "GROUP BY"
+    ]
   },
   {
     "id": "1757",
@@ -1130,7 +1183,14 @@
     "lang": "mysql",
     "runtime": "463 ms",
     "memory": "0B",
-    "timestamp": 1797577653
+    "timestamp": 1797577653,
+    "file": "Easy/1795-rearrange-products-table/Solution.sql",
+    "concepts": [
+      "Subquery",
+      "UNION",
+      "NULL handling",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1873",
@@ -1143,7 +1203,13 @@
     "lang": "mysql",
     "runtime": "586 ms",
     "memory": "0B",
-    "timestamp": 1797577940
+    "timestamp": 1797577940,
+    "file": "Easy/1873-calculate-special-bonus/Solution.sql",
+    "concepts": [
+      "CASE / IF",
+      "LIKE / REGEXP",
+      "ORDER BY"
+    ]
   },
   {
     "id": "1890",
@@ -1156,7 +1222,12 @@
     "lang": "mysql",
     "runtime": "526 ms",
     "memory": "0B",
-    "timestamp": 1797578330
+    "timestamp": 1797578330,
+    "file": "Easy/1890-the-latest-login-in-2020/Solution.sql",
+    "concepts": [
+      "GROUP BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1907",
@@ -1208,7 +1279,17 @@
     "lang": "mysql",
     "runtime": "503 ms",
     "memory": "0B",
-    "timestamp": 1797578831
+    "timestamp": 1797578831,
+    "file": "Easy/1965-employees-with-missing-information/Solution.sql",
+    "concepts": [
+      "JOIN",
+      "LEFT / RIGHT JOIN",
+      "Subquery",
+      "UNION",
+      "NULL handling",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   },
   {
     "id": "1978",
@@ -1260,6 +1341,12 @@
     "lang": "mysql",
     "runtime": "388 ms",
     "memory": "0B",
-    "timestamp": 1797582769
+    "timestamp": 1797582769,
+    "file": "Easy/3436-find-valid-emails/Solution.sql",
+    "concepts": [
+      "LIKE / REGEXP",
+      "ORDER BY",
+      "WHERE filters"
+    ]
   }
 ]
