@@ -467,6 +467,19 @@
     ]
   },
   {
+    "id": "1050",
+    "slug": "actors-and-directors-who-cooperated-at-least-three-times",
+    "title": "Actors and Directors Who Cooperated At Least Three Times",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ],
+    "lang": "mysql",
+    "runtime": "322 ms",
+    "memory": "0B",
+    "timestamp": 1797569673
+  },
+  {
     "id": "1068",
     "slug": "product-sales-analysis-i",
     "title": "Product Sales Analysis I",
